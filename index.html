@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>  المفاجاه هنا💖</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Arial', sans-serif;
+      background-color: #800020 ; /* لون الخلفية بنك */
+      color: #fff;
+      min-height: 100vh;
+      text-align: center;
+      overflow-x: hidden;
+    }
+
+    /* شاشة الباسوورد */
+    #passwordScreen {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      min-height: 100vh;
+      background: rgba(255, 255, 255, 0.2);
+    }
+
+    #passwordScreen input[type="password"] {
+      padding: 12px;
+      font-size: 16px;
+      border-radius: 8px;
+      border: none;
+      margin-top: 15px;
+    }
+
+    #passwordScreen button {
+      padding: 12px 25px;
+      border-radius: 8px;
+      border: none;
+      background-color: #ff69b4; /* فوشيا للنصوص */
+      color: #fff;
+      font-size: 16px;
+      cursor: pointer;
+      margin-top: 10px;
+      transition: 0.3s;
+    }
+
+    #passwordScreen button:hover {
+      background-color: #ff1493;
+      transform: scale(1.05);
+    }
+
+    /* المحتوى بعد الدخول */
+    #content {
+      display: none;
+      max-width: 1200px;
+      margin: 20px auto;
+      padding: 20px;
+      background: rgba(255,255,255,0.1);
+      border-radius: 20px;
+      box-shadow: 0 0 25px rgba(0,0,0,0.2);
+      animation: fadeIn 1s ease-in-out;
+    }
+
+    /* أزرار التصفح بين الصفحات */
+    .tabs {
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+      margin-bottom: 30px;
+      flex-wrap: wrap;
+    }
+
+    .tabs button {
+      padding: 10px 20px;
+      border-radius: 8px;
+      border: none;
+      background-color: #ff69b4; /* فوشيا */
+      color: #fff;
+      font-size: 16px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .tabs button:hover {
+      background-color: #ff1493;
+      transform: scale(1.05);
+    }
+
+    /* صفحات المحتوى */
+    .page {
+      display: none;
+      animation: fadeIn 1s ease-in-out;
+    }
+
+    .page.active {
+      display: block;
+    }
+
+    /* صفحة الرسالة */
+    #messagePage {
+      font-size: 24px;
+      line-height: 1.6;
+      text-align: center;
+      padding: 20px;
+      color: #fff;
+    }
+
+    /* معرض الصور */
+    #imagesPage {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 15px;
+    }
+
+    #imagesPage img {
+      max-width: 200px;
+      border-radius: 12px;
+      border: 3px solid #fff;
+      box-shadow: 0 0 20px rgba(0,0,0,0.2);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    #imagesPage img:hover {
+      transform: scale(1.05) rotate(2deg);
+      box-shadow: 0 0 35px rgba(255,105,180,0.4);
+    }
+
+    /* صفحة الفيديوهات */
+    #videosPage {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    #videosPage video {
+      max-width: 300px;
+      border-radius: 12px;
+      border: 3px solid #fff;
+      box-shadow: 0 0 20px rgba(0,0,0,0.2);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    #videosPage video:hover {
+      transform: scale(1.05) rotate(2deg);
+      box-shadow: 0 0 35px rgba(255,105,180,0.4);
+    }
+
+    @keyframes fadeIn {
+      0% {opacity: 0; transform: translateY(-20px);}
+      100% {opacity: 1; transform: translateY(0);}
+    }
+  </style>
+</head>
+<body>
+
+  <!-- شاشة الباسوورد -->
+  <div id="passwordScreen">
+    <h2>يلا بينا نشوف فيه اي جوا</h2>
+    <input type="password" id="passwordInput" placeholder="كلمة المرور">
+    <button onclick="checkPassword()">ادخل</button>
+    <p id="errorMsg" style="color: #d36273; margin-top:10px;"></p>
+  </div>
+
+  <!-- المحتوى بعد الدخول -->
+  <div id="content">
+    <div class="tabs">
+      <button onclick="showPage('messagePage')">الرسالة 💌</button>
+      <button onclick="showPage('imagesPage')">الصور 📸</button>
+      <button onclick="showPage('videosPage')">الفيديوهات 🎥</button>
+    </div>
+
+    <!-- صفحة الرسالة -->
+    <div class="page" id="messagePage">
+      <p>
+        لولتي روحي و نور عنيا ♥️♥️انا مهما اقول ولا يكفي كلام الدنيا ومهما اكتب عنك مش كفاية كلام ده يوم اتولد فيه سبب من أسباب سعادتي يوم الدنيا قررت تبتسملي وأنا مش واخد بالي أنتي أغلي حاجة فحياتي انتي الي الحاجه الي انا بصحي كل يوم ليها وعليها أنتي الأمان والراحة أنتي الي وجودك مقويني و مخليني مكمل فكل حاجة أنتي كل حاجة حلوه فحياتي كل حاجة حلوه لمصطفي الضحكه الحلوه الي بحب اسمعها و بطمن عليكي وعليا بيها انا ببقي بخير طول ما أنتي بخير انتي الشخص الوحيد الي قادر يغير مودي دايما انتي الحاجه الحلوه في الأيام الصعبة وأنتي الي بتهوني عليا أيامي أنتي الي وجودك يساوي الدنيا أنتي كل الدنيا وكل حاجه حلوه فالدنيا أنتي الي لما بكون زعلان بترضيني ولما اضايق اجري اتكلم معاكي ارتاح واهدي وأحس إني بخير أنتي احسن حاجة طلعت بيها من الكلية أنتي الحاجه الحلوه الي طلعت بيها من الكلية واحسن حاجه لقيتها انتي هدية ربنا ليا فالكلية انا بحمد ربنا كل يوم إني دخلت سياحة وعرفتك يا عمري الغالي أنتي نعمه من ربنا أنك فحياتي وأنك سند ليا فكل الأوقات الي بتشجعني علي كل حاجة عايز اعملها انا عايز اقولك أنك اجدع واطيب واسلك وانضف قلب انا قابلته فحياتي انتي حد جدع أوي ومحترم اوي حد هو موجود فحياتي للخير عمري ما شوفت منك إلا كل خير الاء يعني الجدعنه و الطيبة اكتر حد بيصون الأيام و العشرة أكتر حد عنده قبول واكتر حد محترم جدا حد عنده أساس دينه و مبادئه الحلو حد اتربي صح ومش بيعمل غير الصح أنتي وجودك بالدنيا وأنتي أعز الناس علي قلبي وأغلي حاجة فحياتي وأغلي لولل فحياتي وأغلي لولل علي قلبي أنتي الحلو فحياتي يا لولتي
+ قبل ما أقرب منك كانت الأيام بتيجي وتمشي وكانت الكلية أيام وخلاص دلوقتي الايام بتيجي ومعاها طعم و لون وسبب يخليني أستنى بكرة وانا فرحان انتي وجودك أثر عليا فحاجات كتير انتي الحلو كله فحياتي من وقت ما احنا قريبين وانا بقيت ايام كلها حلو أنا بقيت متعلق بيكي و بوجودك معايا أطمن بيكي وافرح لفرحك واي حاجه فيكي تزعلني أخاف عليكي من كل حاجة وأخاف حاجة تمسك بس انتي الي يهمني فالدنيا دي أنتي الأمان اللي بلاقيه من غير ما أتكلم
+والضحكة اللي بتطلع من قلبي غصب عني والراحة اللي بحسها وأنا بس سامع صوتك في عيد ميلادك حابب أقولك إنك نعمة حقيقية في حياتي وإن ربنا لما رزقني بيكي كان كريم معايا قوي وجودك جنبي مخليني أحس إني مش لوحدي مهما الدنيا ضغطت ومهما الظروف قست ووعد منى أفضل جنبك، أساندك أفرح لفرحك وأطبطب عليكي وقت زعلك وأكون الشخص اللي قلبك يرتاح له من غير مجهود كل سنة وإنتي أجمل حاجة في حياتي وكل سنة ووجودك منوّر أيامي كل سنه وانتي طيبه وبخير دايما يا أغلي ما ليا كل سنه وانتي وسط أهلك و أصحابك يا لولتي كل سنه وانتي أغلي محققة كل الى بتتمناه يا روحي وكل سنة وانتي احسن وأسعد حد فالدنيا كل سنه وانتي قريبة لربنا اكتر واكتر يا نور عيوني وكل سنة وإنتي اشطر لولل واشطر حد فالدنيا يا لولتي كل سنه وانتي فطاعه ربنا و كل سنه وانتي بخير يا لولتي يا أغلي وأعز ما ليا يا خلي الوفي يا كل حاجة حلوه فحياتي يا كل حياتي يا لولتي عيد ميلاد سعيد يا أغلى وأحن وأقرب حد لقلبي  كل سنه وانتي بتعملي أحلي واطعم واحسن كيكه فالدنيا ربنا يخليكي ليا يا لولتي واحسن واحده أكلت من أيدها الكيك الي بتنزل فالقلب و نازله من الجنه ربنا يخليكي ليا و احسن حد يعمل جمبري كدا كدا و مكرونه تحفه تحفه تحفه يا نور عيني تسلم ايدك يا كل ما ليا وكل حاجه حلوه فحياتي أنتي الأيام الحلو وأنتي الحاجه الحلوه في أيامي♥️♥️♥️♥️♥️♥️♥️♥️♥️♥️♥️♥️♥️♥️♥️♥️♥️♥️♥️♥️♥️♥️♥️♥️♥️♥️♥️ 
+      </p>
+    </div>
+
+    <!-- صفحة الصور -->
+    <div class="page" id="imagesPage">
+      <img src="IMG-20240227-WA0033.jpg" alt="صورة رومانسية">
+      <img src="IMG-20240429-WA0105(1).jpg" alt="صورة رومانسية">
+      <img src="IMG-20240613-WA0040.jpg" alt="صورة رومانسية">
+      <img src="IMG-20241226-WA0134.jpg" alt="صورة رومانسية">
+      <img src="IMG-20250125-WA0285.jpg" alt="صورة رومانسية">
+      <img src="IMG-20251005-WA0229.jpg" alt="صورة رومانسية">
+      <img src="IMG-20251005-WA0230.jpg" alt="صورة رومانسية">
+      <img src="IMG-20251103-WA0044.jpg" alt="صورة رومانسية">
+      <img src="IMG-20251103-WA0045.jpg" alt="صورة رومانسية">
+      <img src="IMG-20251202-WA0004.jpg" alt="صورة رومانسية">
+      <img src="IMG-20251202-WA0006.jpg" alt="صورة رومانسية">
+      <img src="IMG-20251202-WA0008.jpg" alt="صورة رومانسية">
+      <img src="IMG-20251206-WA0012.jpg" alt="صورة رومانسية">
+      <img src="IMG-20251206-WA0016.jpg" alt="صورة رومانسية">
+      <img src="IMG-20251206-WA0018.jpg" alt="صورة رومانسية">
+      <img src="IMG-20251206-WA0026.jpg" alt="صورة رومانسية">
+      <img src="IMG-20251206-WA0027.jpg" alt="صورة رومانسية">
+      <img src="IMG-20251206-WA0028.jpg" alt="صورة رومانسية">
+      <img src="IMG-20251211-WA0026.jpg" alt="صورة رومانسية">
+      <img src="IMG-20251206-WA0035.jpg" alt="صورة رومانسية">
+    </div>
+
+    <!-- صفحة الفيديوهات -->
+    <div class="page" id="videosPage">
+      <video controls>
+        <source src="WhatsApp Video 2025-12-31 at 1.13.56 AM.mp4" type="video/mp4">
+        المتصفح لا يدعم الفيديو
+      </video>
+      <video controls>
+        <source src="WhatsApp Video 2025-12-31 at 1.17.49 AM.mp4" type="video/mp4">
+        المتصفح لا يدعم الفيديو
+      </video>
+      <video controls>
+        <source src="214fcdedddadca6db2475061ada2f18b.mp4" type="video/mp4">
+        المتصفح لا يدعم الفيديو
+      </video>
+      <video controls>
+        <source src="333d8795628134801588c353d91e549b.mp4" type="video/mp4">
+        المتصفح لا يدعم الفيديو
+      </video>
+    </div>
+  </div>
+
+  <script>
+    const correctPassword = "112005";
+
+    function checkPassword() {
+      const userPass = document.getElementById("passwordInput").value;
+      const errorMsg = document.getElementById("errorMsg");
+      if(userPass === correctPassword) {
+        document.getElementById("passwordScreen").style.display = "none";
+        document.getElementById("content").style.display = "block";
+        showPage('messagePage'); // تظهر أول صفحة الرسالة
+      } else {
+        errorMsg.textContent = " اكتبي صح بقي مش كدا";
+      }
+    }
+
+    function showPage(pageId) {
+      const pages = document.querySelectorAll('.page');
+      pages.forEach(p => p.classList.remove('active'));
+      document.getElementById(pageId).classList.add('active');
+      window.scrollTo(0,0);
+    }
+  </script>
+
+</body>
+</html>
+
